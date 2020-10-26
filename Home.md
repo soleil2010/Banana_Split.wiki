@@ -42,6 +42,7 @@ quel type de menu et où.
   
 # 8ème semaine
 création de l'objet balle et regarder [vidéo](https://www.youtube.com/watch?v=FD9HZB0Jn1w) pour voir comment mettre en place un système de shoots
+mise en place d'un système de shoot, malheureusement les balles ne rebondissent pas sur la banane, mais partout ailleurs
   
 # 9ème semaine
   
