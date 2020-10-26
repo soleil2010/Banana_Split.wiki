@@ -41,6 +41,7 @@ regardé les différents menu à mettre sur le jeu
 quel type de menu et où.  
   
 # 8ème semaine
+création de l'objet balle et regarder [vidéo](https://www.youtube.com/watch?v=FD9HZB0Jn1w) pour voir comment mettre en place un système de shoots
   
 # 9ème semaine
   
