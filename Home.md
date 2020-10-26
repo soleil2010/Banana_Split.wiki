@@ -1,0 +1,46 @@
+#Origine du projet 
+Banana split a demarré suite a une idée bête.  
+Nous avions une banane devant nous et nous nous sommes dit   
+à quoi pourrait ressembler une banane qui marche dans un monde ?  
+
+#Le projet
+nous avons créé une première version d'une banane 3d, très polygone,  
+j'ai essayé de suivre un tuto sur [youtube](https://www.youtube.com/watch?v=pRo5Qmxbz28)  
+malheureusement le résultat final n'a pas été concluant...  
+  
+nous avons donc utilisé le personnage fourni dans la librairie unity que nous utilisons: [ECM](https://assetstore.unity.com/packages/templates/systems/easy-character-movement-57985)  
+nous avons quand même laissé notre modèle 3D.
+  
+#1ère semaine
+découverte du cours avec un premier exercice.  
+
+#2ème semaine
+continuation de l'exercice gsap et choix des techno + projets
+  
+#3ème semaine
+découverte de Unity, découverte de création d'un terrain et de comment mettre un model blender sur unity.  
+  
+#4ème semaine
+création d'un terrain avec les différents outils lié à cet objet, puis intégration de la banane avec des mouvements customs.  
+découverte des collisions avec les rigidbody et liaison des animations en fonction du mouvement  
+  
+#5ème semaine
+après discussion avec l'enseignant, recherches sur navmesh et mise en place de celle-ci créant plein de problème liés au collission.  
+modification du terrain pour le navmesh ainsi que l'ajout d'arbres et buissons (venant de librairies gratuites d'unity: Fantasy Forest Environment Free Sample, LowPoly Environment Pack)  
+
+#6ème semaine
+recherche de comment faire fonctionner le navMeshAgent sur la doc d'unity. 
+recherche de comment faire une limite de zone avec les navmesh sur la doc d'unity.  
+n'arrivant pas à utiliser notre banane suite à plein de problème nous avons repris  
+notre tout premier modèle humanoïde qui n'avait aucun soucis au niveau du squelette.  
+
+#7ème semaine
+discussion liées au fait d'ajouter des actions tels que tirer des projectiles et  
+faire bouger des mini banane qui disparaissent à l'impact des projectiles  
+regardé les différents menu à mettre sur le jeu  
+quel type de menu et où.  
+  
+#8ème semaine
+  
+#9ème semaine
+  
