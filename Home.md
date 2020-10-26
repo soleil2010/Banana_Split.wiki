@@ -24,7 +24,7 @@ découverte de Unity, découverte de création d'un terrain et de comment mettre
 création d'un terrain avec les différents outils lié à cet objet, puis intégration de la banane avec des mouvements customs.  
 découverte des collisions avec les rigidbody et liaison des animations en fonction du mouvement  
   
-#5ème semaine
+# 5ème semaine
 après discussion avec l'enseignant, recherches sur navmesh et mise en place de celle-ci créant plein de problème liés au collission.  
 modification du terrain pour le navmesh ainsi que l'ajout d'arbres et buissons (venant de librairies gratuites d'unity: Fantasy Forest Environment Free Sample, LowPoly Environment Pack)  
 
