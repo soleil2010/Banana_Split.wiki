@@ -15,7 +15,7 @@ Puis finalement nous avons réussi à faire un personnage hmain, car cette foici
 ## Nos inspirations
 * Nos tutos unity viennent casiment tous de : [brackets](https://www.youtube.com/user/CodeBrackets)
 
-#Notre avancée
+# Notre avancée
 ## 1ère semaine
 découverte du cours avec un premier exercice.  
 
@@ -50,4 +50,4 @@ création de l'objet balle et regarder [vidéo](https://www.youtube.com/watch?v=
 mise en place d'un système de shoot, malheureusement les balles ne rebondissent pas sur la banane, mais partout ailleurs
   
 ## 9ème semaine
- 
+Notre banane a eu un soucis majeur, ayant utilisé le site maximo pour avoir des animations sur notre banane, nous n'avons pas eu une banane avec toutes les animations, mais une banane par animations et on a cherché comment regrouper le tout
