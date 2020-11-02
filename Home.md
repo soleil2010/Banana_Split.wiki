@@ -50,4 +50,5 @@ création de l'objet balle et regarder [vidéo](https://www.youtube.com/watch?v=
 mise en place d'un système de shoot, malheureusement les balles ne rebondissent pas sur la banane, mais partout ailleurs
   
 ## 9ème semaine
-Notre banane a eu un soucis majeur, ayant utilisé le site maximo pour avoir des animations sur notre banane, nous n'avons pas eu une banane avec toutes les animations, mais une banane par animations et on a cherché comment regrouper le tout
+Notre banane a eu un soucis majeur, ayant utilisé le site maximo pour avoir des animations sur notre banane, nous n'avons pas eu une banane avec toutes les animations, mais une banane par animations et on a cherché comment regrouper le tou.
+Apreès 2h d'essaie d'utilisation de la camera pour viser, mais sans succès (diogo) j'ai décidé de m'arrêter sur ce point et faire mes recherches du pourquoi et comment le raydrawn ne fonctionne pas
