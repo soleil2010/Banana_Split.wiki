@@ -13,7 +13,7 @@ nous avons quand même laissé notre modèle 3D.
 Puis finalement nous avons réussi à faire un personnage hmain, car cette foici nous avions réussi à implémenter le squelette et donc pouvoir faire des animations correct.
 
 ## Nos inspirations
-* Nos tutos unity viennent casiment tous de : [brackets](https://www.youtube.com/user/CodeBrackets)
+* Nos tutos unity viennent casiment tous de : [brackeys](https://www.youtube.com/user/Brackeys)
 
 # Notre avancée
 ## 1ère semaine
