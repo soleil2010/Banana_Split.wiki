@@ -10,7 +10,8 @@ malheureusement le résultat final n'a pas été concluant...
   
 nous avons donc utilisé le personnage fourni dans la librairie unity que nous utilisons: [ECM](https://assetstore.unity.com/packages/templates/systems/easy-character-movement-57985)  
 nous avons quand même laissé notre modèle 3D.
-  
+Puis finalement nous avons réussi à faire un personnage hmain, car cette foici nous avions réussi à implémenter le squelette et donc pouvoir faire des animations correct.
+
 # 1ère semaine
 découverte du cours avec un premier exercice.  
 
