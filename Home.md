@@ -31,24 +31,40 @@ découverte des collisions avec les rigidbody et liaison des animations en fonct
   
 ## 5ème semaine
 après discussion avec l'enseignant, recherches sur navmesh et mise en place de celle-ci créant plein de problème liés au collission.  
-modification du terrain pour le navmesh ainsi que l'ajout d'arbres et buissons (venant de librairies gratuites d'unity: Fantasy Forest Environment Free Sample, LowPoly Environment Pack)  
+modification du terrain pour le navmesh ainsi que l'ajout d'arbres et buissons (venant de librairies gratuites d'unity: Fantasy Forest Environment Free Sample, LowPoly Environment Pack)
+
+Cherche sur la création de menu en utilisant les canvas 
+[vidéo](https://youtu.be/zc8ac_qUXQY)  
 
 ## 6ème semaine
 recherche de comment faire fonctionner le navMeshAgent sur la doc d'unity. 
 recherche de comment faire une limite de zone avec les navmesh sur la doc d'unity.  
 n'arrivant pas à utiliser notre banane suite à plein de problème nous avons repris  
-notre tout premier modèle humanoïde qui n'avait aucun soucis au niveau du squelette.  
+notre tout premier modèle humanoïde qui n'avait aucun soucis au niveau du squelette.
+
+Développement de la page d'accueil du menu, options et quit  
 
 ## 7ème semaine
 discussion liées au fait d'ajouter des actions tels que tirer des projectiles et  
 faire bouger des mini banane qui disparaissent à l'impact des projectiles  
 regardé les différents menu à mettre sur le jeu  
 quel type de menu et où.  
+
+Recherche sur l'implémentation d'un model sur un canvas
+Recherche d'ajout d'animation lors d'un hover
   
 ## 8ème semaine
 création de l'objet balle et regarder [vidéo](https://www.youtube.com/watch?v=FD9HZB0Jn1w) pour voir comment mettre en place un système de shoots
 mise en place d'un système de shoot, malheureusement les balles ne rebondissent pas sur la banane, mais partout ailleurs
+
+Recherche d'ajout d'animation lors d'un hover
+Décrire les différentes actions du menu
+merge les features de diogo et ajouter la fonctionnalité start
   
 ## 9ème semaine
 Notre banane a eu un soucis majeur, ayant utilisé le site maximo pour avoir des animations sur notre banane, nous n'avons pas eu une banane avec toutes les animations, mais une banane par animations et on a cherché comment regrouper le tou.
 Apreès 2h d'essaie d'utilisation de la camera pour viser, mais sans succès (diogo) j'ai décidé de m'arrêter sur ce point et faire mes recherches du pourquoi et comment le raydrawn ne fonctionne pas
+
+Ajouter un menu que l'on peut accèder lorsqu'on joue
+y accèder avec la touche "esc"
+ajouter les options et la possibilité de revenir au menu principal
