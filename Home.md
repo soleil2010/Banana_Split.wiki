@@ -67,7 +67,13 @@ Apreès 2h d'essaie d'utilisation de la camera pour viser, mais sans succès (di
 
 Ajouter un menu que l'on peut accèder lorsqu'on joue et on peut y accèder avec la touche "esc".  
 Ajouter les options et la possibilité de revenir au menu principal.  
-
+  
+# Améliorations possibles
+Refaire le squelette de la banane pour la rendre utilisable, donc remplacer notre humain temporaire par une nouvelle banane.  
+Faire que les tirs soient liés à la vision et non au personnage, cela permettrait donc de tirer comme nous le souhaitons.  
+Faire des petits ennemis à toucher avec nos balles.  
+Dans le menu faire en sorte que lorsque l'on passe sur les différents boutons la banane fasse différentes animations.  
+  
 # Conclusions
 L'idéee du projet nous a beaucoup plus, utiliser unity nous intéressait fortement, mais le temps a joué en notre défaveur.  
 En effet pour utiliser unity on devait consulter beaucoup de docs pour pouvoir bien le prendre en main. On a donc perdu beaucoup de temps sur notre apprentissage de l'utilisation d'Unity et en contrepartie nous avons pas eu assez de temps pour dévelloper.  
