@@ -31,8 +31,8 @@ découverte des collisions avec les rigidbody et liaison des animations en fonct
   
 ## 5ème semaine
 après discussion avec l'enseignant, recherches sur navmesh et mise en place de celle-ci créant plein de problème liés au collission.  
-modification du terrain pour le navmesh ainsi que l'ajout d'arbres et buissons (venant de librairies gratuites d'unity: Fantasy Forest Environment Free Sample, LowPoly Environment Pack)
-
+modification du terrain pour le navmesh ainsi que l'ajout d'arbres et buissons (venant de librairies gratuites d'unity: Fantasy Forest Environment Free Sample, LowPoly Environment Pack)  
+  
 Cherche sur la création de menu en utilisant les canvas 
 [vidéo](https://youtu.be/zc8ac_qUXQY)  
 
@@ -49,21 +49,29 @@ discussion liées au fait d'ajouter des actions tels que tirer des projectiles e
 faire bouger des mini banane qui disparaissent à l'impact des projectiles  
 regardé les différents menu à mettre sur le jeu  
 quel type de menu et où.  
-
-Recherche sur l'implémentation d'un model sur un canvas.
-Recherche d'ajout d'animation lors d'un hover.
+  
+Recherche sur l'implémentation d'un model sur un canvas.  
+Recherche d'ajout d'animation lors d'un hover.  
   
 ## 8ème semaine
 création de l'objet balle et regarder [vidéo](https://www.youtube.com/watch?v=FD9HZB0Jn1w) pour voir comment mettre en place un système de shoots
 mise en place d'un système de shoot, malheureusement les balles ne rebondissent pas sur la banane, mais partout ailleurs
-
-Recherche d'ajout d'animation lors d'un hover.
-Décrire les différentes actions du menu.
-merge les features de diogo et ajouter la fonctionnalité start.
+  
+Recherche d'ajout d'animation lors d'un hover.  
+Décrire les différentes actions du menu.  
+merge les features de diogo et ajouter la fonctionnalité start.  
   
 ## 9ème semaine
 Notre banane a eu un soucis majeur, ayant utilisé le site maximo pour avoir des animations sur notre banane, nous n'avons pas eu une banane avec toutes les animations, mais une banane par animations et on a cherché comment regrouper le tou.
-Apreès 2h d'essaie d'utilisation de la camera pour viser, mais sans succès (diogo) j'ai décidé de m'arrêter sur ce point et faire mes recherches du pourquoi et comment le raydrawn ne fonctionne pas
+Apreès 2h d'essaie d'utilisation de la camera pour viser, mais sans succès (diogo) j'ai décidé de m'arrêter sur ce point et faire mes recherches du pourquoi et comment le raydrawn ne fonctionne pas  
 
-Ajouter un menu que l'on peut accèder lorsqu'on joue et on peut y accèder avec la touche "esc".
-Ajouter les options et la possibilité de revenir au menu principal.
+Ajouter un menu que l'on peut accèder lorsqu'on joue et on peut y accèder avec la touche "esc".  
+Ajouter les options et la possibilité de revenir au menu principal.  
+
+# Conclusions
+L'idéee du projet nous a beaucoup plus, utiliser unity nous intéressait fortement, mais le temps a joué en notre défaveur.  
+En effet pour utiliser unity on devait consulter beaucoup de docs pour pouvoir bien le prendre en main. On a donc perdu beaucoup de temps sur notre apprentissage de l'utilisation d'Unity et en contrepartie nous avons pas eu assez de temps pour dévelloper.  
+Apprendre pendant ce cours, comme nous avions d'autres projets en parallèle il était difficile de consolider ceux-ci et donc difficile de switch mentalement d'un projet à l'autre.  
+Comme le cours était sur l'animation nous avons prioriser notre projet sur l'implémentation d'animation.  
+  
+Si nous devions recommencer, nous commencerions par de la 2d avant de s'attaquer à la 3d et avec un framework plus simple de manière à avancer et comprendre plus vite.  
